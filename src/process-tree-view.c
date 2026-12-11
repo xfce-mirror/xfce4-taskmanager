@@ -646,7 +646,7 @@ create_popup_menu (XtmProcessTreeView *treeview, GPid pid, guint activate_time)
 	static GtkWidget *menu = NULL;
 
 	if (menu != NULL)
-		gtk_menu_detach (GTK_MENU (menu));
+		gtk_widget_destroy (menu);
 
 	menu = build_context_menu (treeview, pid);
 	gtk_menu_attach_to_widget (GTK_MENU (menu), gtk_widget_get_toplevel (GTK_WIDGET (treeview)), NULL);
