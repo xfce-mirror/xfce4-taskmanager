@@ -399,11 +399,18 @@ save_columns_positions (XtmProcessTreeView *treeview)
 static GtkWidget *
 get_our_attached_widget (GtkMenuItem *mi)
 {
-	GtkWidget *widget;
-	do
+	GtkWidget *widget = GTK_WIDGET (mi);
+
+	while (GTK_IS_MENU_ITEM (widget))
 	{
-		widget = gtk_menu_get_attach_widget (GTK_MENU (gtk_widget_get_parent (GTK_WIDGET (mi))));
-	} while (GTK_IS_MENU_ITEM (widget));
+		GtkWidget *menu = gtk_widget_get_parent (widget);
+
+		/* the menu item made for the Delete key is not in a menu */
+		if (GTK_IS_MENU (menu))
+			widget = gtk_menu_get_attach_widget (GTK_MENU (menu));
+		else
+			widget = g_object_get_data (G_OBJECT (widget), "window");
+	}
 
 	return widget;
 }
@@ -711,6 +718,7 @@ treeview_key_pressed (XtmProcessTreeView *treeview, GdkEventKey *event)
 		GtkWidget *mi;
 		mi = gtk_menu_item_new_with_label (_("Stop"));
 		g_object_set_data (G_OBJECT (mi), "pid", GINT_TO_POINTER (pid));
+		g_object_set_data (G_OBJECT (mi), "window", gtk_widget_get_toplevel (GTK_WIDGET (treeview)));
 		if ((event->state & modifiers) == GDK_SHIFT_MASK)
 			cb_send_signal (GTK_MENU_ITEM (mi), GINT_TO_POINTER (XTM_SIGNAL_KILL));
 		else
