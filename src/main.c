@@ -8,6 +8,10 @@
  * (at your option) any later version.
  */
 
+#ifdef HAVE_XFCE_REVISION_H
+#include "xfce-revision.h"
+#endif
+
 #include "process-window.h"
 #include "settings.h"
 #include "task-manager.h"
@@ -24,10 +28,12 @@ static XtmTaskManager *task_manager;
 static guint timer_id;
 static gboolean start_hidden = FALSE;
 static gboolean standalone = FALSE;
+static gboolean print_version = FALSE;
 
 static GOptionEntry main_entries[] = {
 	{ "start-hidden", 0, G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &start_hidden, "Don't open a task manager window", NULL },
 	{ "standalone", 0, G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &standalone, "Launch standalone", NULL },
+	{ "version", 'V', G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &print_version, N_ ("Print version information and exit"), NULL },
 	{ NULL, 0, 0, 0, NULL, NULL, NULL }
 };
 
@@ -236,6 +242,18 @@ main (int argc, char *argv[])
 		return 1;
 	}
 	g_option_context_free (opt_context);
+
+	if (print_version)
+	{
+		g_print ("%s", PACKAGE_NAME);
+		g_print (" %s (Xfce %s)\n\n", VERSION_FULL, xfce_version_string ());
+		g_print ("%s\n", "Copyright (c) 2005-" COPYRIGHT_YEAR);
+		g_print ("\t%s\n\n", _("The Xfce development team. All rights reserved."));
+		g_print (_("Please report bugs to <%s>."), PACKAGE_BUGREPORT);
+		g_print ("\n");
+
+		return EXIT_SUCCESS;
+	}
 
 	app = g_application_new ("xfce.taskmanager", standalone ? G_APPLICATION_NON_UNIQUE : G_APPLICATION_FLAGS_NONE);
 	g_application_register (G_APPLICATION (app), NULL, &error);
