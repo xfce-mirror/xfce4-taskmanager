@@ -31,8 +31,8 @@ static gboolean standalone = FALSE;
 static gboolean print_version = FALSE;
 
 static GOptionEntry main_entries[] = {
-	{ "start-hidden", 0, G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &start_hidden, "Don't open a task manager window", NULL },
-	{ "standalone", 0, G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &standalone, "Launch standalone", NULL },
+	{ "start-hidden", '\0', G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &start_hidden, N_ ("Don't open a task manager window"), NULL },
+	{ "standalone", '\0', G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &standalone, N_ ("Launch standalone"), NULL },
 	{ "version", 'V', G_OPTION_FLAG_IN_MAIN, G_OPTION_ARG_NONE, &print_version, N_ ("Print version information and exit"), NULL },
 	{ NULL, 0, 0, 0, NULL, NULL, NULL }
 };
