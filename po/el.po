@@ -17,7 +17,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-10-24 13:00+0200\n"
+"POT-Creation-Date: 2026-12-19 12:57+0100\n"
 "PO-Revision-Date: 2013-07-03 18:41+0000\n"
 "Last-Translator: Ioannis LM, 2023,2026\n"
 "Language-Team: Greek (http://app.transifex.com/xfce/xfce-apps/language/el/)\n"
@@ -28,8 +28,8 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: xfce4-taskmanager.desktop.in:3 xfce4-taskmanager.desktop.in:5
-#: src/main.c:226 src/process-tree-view.c:420 src/process-tree-view.c:436
-#: src/process-tree-view.c:468 src/process-window.ui:7
+#: src/main.c:232 src/process-tree-view.c:440 src/process-tree-view.c:457
+#: src/process-tree-view.c:490 src/process-window.ui:7
 #: src/settings-dialog.c:142
 msgid "Task Manager"
 msgstr "Διαχειριστής διεργασιών"
@@ -42,11 +42,23 @@ msgstr "Εύκολη στη χρήση εφαρμογή για για την ε�
 msgid "monitor;resources;system;task;performance;"
 msgstr "εποπτεία;πόροι;σύστημα;διεργασία;απόδοση;"
 
-#: src/main.c:55
+#: src/main.c:34
+msgid "Don't open a task manager window"
+msgstr ""
+
+#: src/main.c:35
+msgid "Launch standalone"
+msgstr ""
+
+#: src/main.c:36
+msgid "Print version information and exit"
+msgstr "Εμφάνιση πληροφοριών έκδοσης και έξοδος"
+
+#: src/main.c:61
 msgid "Quit"
 msgstr "Κλείσιμο"
 
-#: src/main.c:174
+#: src/main.c:180
 #, c-format
 msgid ""
 "<b>Processes:</b> %u\n"
@@ -55,11 +67,20 @@ msgid ""
 "<b>Swap:</b> %s"
 msgstr "<b>Διεργασίες:</b> %u\n<b>Επεξεργαστής:</b> %.0f%%\n<b>Μνήμη:</b> %s\n<b>Swap:</b> %s"
 
-#: src/main.c:258
+#: src/main.c:251
+msgid "The Xfce development team. All rights reserved."
+msgstr "Η ομάδα ανάπτυξης του Xfce. Με την επιφύλαξη παντός νόμιμου δικαιώματος."
+
+#: src/main.c:252
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Παρακαλούμε αναφέρετε τα σφάλματα στο <%s>."
+
+#: src/main.c:276
 msgid "Xfce Notify Daemon"
 msgstr "Υπηρεσία ειδοποιήσεων Xfce"
 
-#: src/main.c:260
+#: src/main.c:278
 msgid "Settings daemon is unavailable"
 msgstr "Η υπηρεσία ρυθμίσεων δεν είναι διαθέσιμη"
 
@@ -133,91 +154,91 @@ msgstr "Group CPU"
 msgid "Prio."
 msgstr "Προτερ."
 
-#: src/process-tree-view.c:416
+#: src/process-tree-view.c:436
 msgid "Terminate task"
 msgstr "Τερματισμός διεργασίας"
 
-#: src/process-tree-view.c:416
+#: src/process-tree-view.c:436
 msgid "Kill task"
 msgstr "Βίαιος τερματισμός διεργασίας"
 
-#: src/process-tree-view.c:418
+#: src/process-tree-view.c:438
 #, c-format
 msgid "Are you sure you want to send the %s signal to the PID %d?"
 msgstr "Θέλετε σίγουρα να στείλετε σήμα %s στο PID %d;"
 
-#: src/process-tree-view.c:419
+#: src/process-tree-view.c:439
 msgid "terminate"
 msgstr "τερματισμού"
 
-#: src/process-tree-view.c:419
+#: src/process-tree-view.c:439
 msgid "kill"
 msgstr "βίαιου τερματισμού"
 
-#: src/process-tree-view.c:431
+#: src/process-tree-view.c:452
 msgid "Error sending signal"
 msgstr "Σφάλμα στην αποστολή του σήματος"
 
-#: src/process-tree-view.c:433
+#: src/process-tree-view.c:454
 #, c-format
 msgid ""
 "An error was encountered by sending a signal to the PID %d. It is likely you"
 " don't have the required privileges."
 msgstr "Προέκυψε σφάλμα στην αποστολή του σήματος για τη διεργασία με PID %d. Είναι πιθανό να μην έχετε τα απαραίτητα δικαιώματα."
 
-#: src/process-tree-view.c:463
+#: src/process-tree-view.c:485
 msgid "Error setting priority"
 msgstr "Σφάλμα στη ρύθμιση προτεραιότητας"
 
-#: src/process-tree-view.c:465
+#: src/process-tree-view.c:487
 #, c-format
 msgid ""
 "An error was encountered by setting a priority to the PID %d. It is likely "
 "you don't have the required privileges."
 msgstr "Προέκυψε σφάλμα στη ρύθμιση προτεραιότητας για την διεργασία με PID %d. Είναι πιθανό να μην έχετε τα κατάλληλα δικαιώματα."
 
-#: src/process-tree-view.c:553 src/process-tree-view.c:696
+#: src/process-tree-view.c:575 src/process-tree-view.c:719
 msgid "Stop"
 msgstr "Σταμάτημα"
 
-#: src/process-tree-view.c:560
+#: src/process-tree-view.c:582
 msgid "Continue"
 msgstr "Συνέχεια"
 
-#: src/process-tree-view.c:566
+#: src/process-tree-view.c:588
 msgid "Terminate"
 msgstr "Τερματισμός"
 
-#: src/process-tree-view.c:572
+#: src/process-tree-view.c:594
 msgid "Kill"
 msgstr "Βίαιος τερματισμός"
 
-#: src/process-tree-view.c:579
+#: src/process-tree-view.c:601
 msgid "Very low"
 msgstr "Πολύ χαμηλή"
 
-#: src/process-tree-view.c:584
+#: src/process-tree-view.c:606
 msgid "Low"
 msgstr "Χαμηλή"
 
-#: src/process-tree-view.c:589
+#: src/process-tree-view.c:611
 msgid "Normal"
 msgstr "Κανονική"
 
-#: src/process-tree-view.c:594
+#: src/process-tree-view.c:616
 msgid "High"
 msgstr "Υψηλή"
 
-#: src/process-tree-view.c:599
+#: src/process-tree-view.c:621
 msgid "Very high"
 msgstr "Πολύ υψηλή"
 
-#: src/process-tree-view.c:604 src/settings-dialog.ui:499
+#: src/process-tree-view.c:626 src/settings-dialog.ui:499
 msgid "Priority"
 msgstr "Προτεραιότητα"
 
 #. Same trick as above
-#: src/process-tree-view.c:608 src/process-tree-view.c:707
+#: src/process-tree-view.c:630 src/process-tree-view.c:731
 msgid "Copy command line"
 msgstr "Αντιγραφή της γραμμής εντολών"
 
