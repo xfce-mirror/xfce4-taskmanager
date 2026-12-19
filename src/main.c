@@ -239,7 +239,7 @@ main (int argc, char *argv[])
 		g_print ("Unable to parse arguments: %s\n", error->message);
 		g_error_free (error);
 		g_option_context_free (opt_context);
-		return 1;
+		return EXIT_FAILURE;
 	}
 	g_option_context_free (opt_context);
 
@@ -268,7 +268,7 @@ main (int argc, char *argv[])
 		if (!start_hidden)
 			g_application_activate (G_APPLICATION (app));
 		g_object_unref (app);
-		return 0;
+		return EXIT_SUCCESS;
 	}
 
 	if (!xfconf_init (&error))
@@ -279,7 +279,7 @@ main (int argc, char *argv[])
 			error->message,
 			"application-exit", GTK_RESPONSE_ACCEPT,
 			NULL);
-		exit (EXIT_FAILURE);
+		return EXIT_FAILURE;
 	}
 
 	channel = xfconf_channel_get (CHANNEL);
@@ -318,5 +318,5 @@ main (int argc, char *argv[])
 		g_object_unref (status_icon_or_null);
 	xfconf_shutdown ();
 
-	return 0;
+	return EXIT_SUCCESS;
 }
