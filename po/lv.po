@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2026-10-24 13:00+0200\n"
+"POT-Creation-Date: 2026-12-19 12:57+0100\n"
 "PO-Revision-Date: 2013-07-03 18:41+0000\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>, 2007,2009,2026\n"
 "Language-Team: Latvian (http://app.transifex.com/xfce/xfce-apps/language/lv/)\n"
@@ -21,8 +21,8 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
 
 #: xfce4-taskmanager.desktop.in:3 xfce4-taskmanager.desktop.in:5
-#: src/main.c:226 src/process-tree-view.c:420 src/process-tree-view.c:436
-#: src/process-tree-view.c:468 src/process-window.ui:7
+#: src/main.c:232 src/process-tree-view.c:440 src/process-tree-view.c:457
+#: src/process-tree-view.c:490 src/process-window.ui:7
 #: src/settings-dialog.c:142
 msgid "Task Manager"
 msgstr "Uzdevumu pārvaldnieks"
@@ -35,11 +35,23 @@ msgstr "Viegli lietojama lietotne sistēmas resursu uzraudzībai"
 msgid "monitor;resources;system;task;performance;"
 msgstr "uzraudzīt;resursi;sistēma;uzdevums;veiktspēja;monitor;resources;system;task;performance;"
 
-#: src/main.c:55
+#: src/main.c:34
+msgid "Don't open a task manager window"
+msgstr ""
+
+#: src/main.c:35
+msgid "Launch standalone"
+msgstr ""
+
+#: src/main.c:36
+msgid "Print version information and exit"
+msgstr "Izdrukāt versijas informāciju un iziet"
+
+#: src/main.c:61
 msgid "Quit"
 msgstr "Iziet"
 
-#: src/main.c:174
+#: src/main.c:180
 #, c-format
 msgid ""
 "<b>Processes:</b> %u\n"
@@ -48,11 +60,20 @@ msgid ""
 "<b>Swap:</b> %s"
 msgstr "<b>Procesi:</b> %u\n<b>CPU:</b> %.0f%%\n<b>Atmiņa:</b> %s\n<b>Maiņatmiņa:</b> %s"
 
-#: src/main.c:258
+#: src/main.c:251
+msgid "The Xfce development team. All rights reserved."
+msgstr "Xfce izstrādātāju komanda. Visas tiesības paturētas."
+
+#: src/main.c:252
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Lūdzu, ziņojiet par kļūdām <%s>."
+
+#: src/main.c:276
 msgid "Xfce Notify Daemon"
 msgstr "Xfce paziņojumu dēmons"
 
-#: src/main.c:260
+#: src/main.c:278
 msgid "Settings daemon is unavailable"
 msgstr "Iestatījumu dēmons nav pieejams"
 
@@ -126,91 +147,91 @@ msgstr "Grupas CPU"
 msgid "Prio."
 msgstr "Prior."
 
-#: src/process-tree-view.c:416
+#: src/process-tree-view.c:436
 msgid "Terminate task"
 msgstr "Izbeigt uzdevumu"
 
-#: src/process-tree-view.c:416
+#: src/process-tree-view.c:436
 msgid "Kill task"
 msgstr "Nobeigt uzdevumu"
 
-#: src/process-tree-view.c:418
+#: src/process-tree-view.c:438
 #, c-format
 msgid "Are you sure you want to send the %s signal to the PID %d?"
 msgstr "Vai tiešām vēlaties nosūtīt signālu %s procesam ar PID %d?"
 
-#: src/process-tree-view.c:419
+#: src/process-tree-view.c:439
 msgid "terminate"
 msgstr "izbeigt"
 
-#: src/process-tree-view.c:419
+#: src/process-tree-view.c:439
 msgid "kill"
 msgstr "nobeigt"
 
-#: src/process-tree-view.c:431
+#: src/process-tree-view.c:452
 msgid "Error sending signal"
 msgstr "Kļūda, sūtot signālu"
 
-#: src/process-tree-view.c:433
+#: src/process-tree-view.c:454
 #, c-format
 msgid ""
 "An error was encountered by sending a signal to the PID %d. It is likely you"
 " don't have the required privileges."
 msgstr "Sūtot signālu procesam ar PID %d, radās kļūda. Visticamāk, jums nav vajadzīgo tiesību."
 
-#: src/process-tree-view.c:463
+#: src/process-tree-view.c:485
 msgid "Error setting priority"
 msgstr "Kļūda, iestatot prioritāti"
 
-#: src/process-tree-view.c:465
+#: src/process-tree-view.c:487
 #, c-format
 msgid ""
 "An error was encountered by setting a priority to the PID %d. It is likely "
 "you don't have the required privileges."
 msgstr "Iestatot prioritāti procesam ar PID %d, radās kļūda. Visticamāk, jums nav vajadzīgo tiesību."
 
-#: src/process-tree-view.c:553 src/process-tree-view.c:696
+#: src/process-tree-view.c:575 src/process-tree-view.c:719
 msgid "Stop"
 msgstr "Apturēt"
 
-#: src/process-tree-view.c:560
+#: src/process-tree-view.c:582
 msgid "Continue"
 msgstr "Turpināt"
 
-#: src/process-tree-view.c:566
+#: src/process-tree-view.c:588
 msgid "Terminate"
 msgstr "Izbeigt"
 
-#: src/process-tree-view.c:572
+#: src/process-tree-view.c:594
 msgid "Kill"
 msgstr "Nobeigt"
 
-#: src/process-tree-view.c:579
+#: src/process-tree-view.c:601
 msgid "Very low"
 msgstr "Ļoti zema"
 
-#: src/process-tree-view.c:584
+#: src/process-tree-view.c:606
 msgid "Low"
 msgstr "Zema"
 
-#: src/process-tree-view.c:589
+#: src/process-tree-view.c:611
 msgid "Normal"
 msgstr "Parasta"
 
-#: src/process-tree-view.c:594
+#: src/process-tree-view.c:616
 msgid "High"
 msgstr "Augsta"
 
-#: src/process-tree-view.c:599
+#: src/process-tree-view.c:621
 msgid "Very high"
 msgstr "Ļoti augsta"
 
-#: src/process-tree-view.c:604 src/settings-dialog.ui:499
+#: src/process-tree-view.c:626 src/settings-dialog.ui:499
 msgid "Priority"
 msgstr "Prioritāte"
 
 #. Same trick as above
-#: src/process-tree-view.c:608 src/process-tree-view.c:707
+#: src/process-tree-view.c:630 src/process-tree-view.c:731
 msgid "Copy command line"
 msgstr "Kopēt komandrindu"
 
