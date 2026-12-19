@@ -11,7 +11,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Xfce Apps\n"
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
-"POT-Creation-Date: 2025-07-18 10:42+0200\n"
+"POT-Creation-Date: 2026-12-19 12:57+0100\n"
 "PO-Revision-Date: 2013-07-03 18:41+0000\n"
 "Last-Translator: Zmicer Turok <zmicerturok@gmail.com >, 2018\n"
 "Language-Team: Belarusian (http://app.transifex.com/xfce/xfce-apps/language/be/)\n"
@@ -22,7 +22,7 @@ msgstr ""
 "Plural-Forms: nplurals=4; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : n%10==0 || (n%10>=5 && n%10<=9) || (n%100>=11 && n%100<=14)? 2 : 3);\n"
 
 #: xfce4-taskmanager.desktop.in:3 xfce4-taskmanager.desktop.in:5
-#: src/main.c:221 src/process-tree-view.c:442 src/process-tree-view.c:458
+#: src/main.c:232 src/process-tree-view.c:440 src/process-tree-view.c:457
 #: src/process-tree-view.c:490 src/process-window.ui:7
 #: src/settings-dialog.c:142
 msgid "Task Manager"
@@ -36,11 +36,23 @@ msgstr "Простая праграма для назірання за выка�
 msgid "monitor;resources;system;task;performance;"
 msgstr ""
 
-#: src/main.c:55
+#: src/main.c:34
+msgid "Don't open a task manager window"
+msgstr ""
+
+#: src/main.c:35
+msgid "Launch standalone"
+msgstr ""
+
+#: src/main.c:36
+msgid "Print version information and exit"
+msgstr "Вывесці інфармацыю пра версію і выйсці"
+
+#: src/main.c:61
 msgid "Quit"
 msgstr "Выйсці"
 
-#: src/main.c:169
+#: src/main.c:180
 #, c-format
 msgid ""
 "<b>Processes:</b> %u\n"
@@ -49,110 +61,119 @@ msgid ""
 "<b>Swap:</b> %s"
 msgstr "<b>Працэсы:</b> %u\n<b>CPU:</b> %.0f%%\n<b>Памяць:</b> %s\n<b>Swap:</b> %s"
 
-#: src/main.c:254
+#: src/main.c:251
+msgid "The Xfce development team. All rights reserved."
+msgstr "Каманда распрацоўкі Xfce. Усе правы абароненыя."
+
+#: src/main.c:252
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Калі ласка, паведамляйце пра памылкі на <%s>."
+
+#: src/main.c:276
 msgid "Xfce Notify Daemon"
 msgstr "Дэман апавяшчэнняў Xfce"
 
-#: src/main.c:256
+#: src/main.c:278
 msgid "Settings daemon is unavailable"
 msgstr "Дэман налад недаступны"
 
-#: src/process-statusbar.c:187 src/process-window.c:561
+#: src/process-statusbar.c:181 src/process-window.c:602
 #, c-format
 msgid "CPU: %s%%"
 msgstr "CPU: %s%%"
 
-#: src/process-statusbar.c:195 src/process-window.c:565
+#: src/process-statusbar.c:189 src/process-window.c:606
 #, c-format
 msgid "Memory: %s"
 msgstr "Памяць: %s"
 
-#: src/process-statusbar.c:203
+#: src/process-statusbar.c:197
 #, c-format
 msgid "Swap: %s"
 msgstr "Swap: %s"
 
-#: src/process-statusbar.c:218
+#: src/process-statusbar.c:212
 #, c-format
 msgid "Processes: %d"
 msgstr "Працэсаў: %d"
 
-#: src/process-tree-view.c:153
+#: src/process-tree-view.c:151
 msgid "Task"
 msgstr "Задача"
 
-#: src/process-tree-view.c:164 src/settings-dialog.ui:359
+#: src/process-tree-view.c:162 src/settings-dialog.ui:359
 msgid "PID"
 msgstr "PID"
 
-#: src/process-tree-view.c:172 src/settings-dialog.ui:373
+#: src/process-tree-view.c:170 src/settings-dialog.ui:373
 msgid "PPID"
 msgstr "PPID"
 
-#: src/process-tree-view.c:180 src/settings-dialog.ui:387
+#: src/process-tree-view.c:178 src/settings-dialog.ui:387
 msgid "State"
 msgstr "Стан"
 
-#: src/process-tree-view.c:189
+#: src/process-tree-view.c:187
 msgid "VSZ"
 msgstr "VSZ"
 
-#: src/process-tree-view.c:197
+#: src/process-tree-view.c:195
 msgid "Group VSZ"
 msgstr ""
 
-#: src/process-tree-view.c:205
+#: src/process-tree-view.c:203
 msgid "RSS"
 msgstr "RSS"
 
-#: src/process-tree-view.c:213
+#: src/process-tree-view.c:211
 msgid "Group RSS"
 msgstr ""
 
-#: src/process-tree-view.c:221 src/settings-dialog.ui:457
+#: src/process-tree-view.c:219 src/settings-dialog.ui:457
 msgid "UID"
 msgstr "UID"
 
-#: src/process-tree-view.c:229 src/settings-dialog.ui:471
+#: src/process-tree-view.c:227 src/settings-dialog.ui:471
 msgid "CPU"
 msgstr "CPU"
 
-#: src/process-tree-view.c:237 src/settings-dialog.ui:485
+#: src/process-tree-view.c:235 src/settings-dialog.ui:485
 msgid "Group CPU"
 msgstr ""
 
 #. TRANSLATORS: “Prio.” is short for Priority, it appears in the tree view
 #. header.
-#: src/process-tree-view.c:246
+#: src/process-tree-view.c:244
 msgid "Prio."
 msgstr "Прыяр."
 
-#: src/process-tree-view.c:438
+#: src/process-tree-view.c:436
 msgid "Terminate task"
 msgstr "Знішчыць задачу"
 
-#: src/process-tree-view.c:438
+#: src/process-tree-view.c:436
 msgid "Kill task"
 msgstr "Забіць задачу"
 
-#: src/process-tree-view.c:440
+#: src/process-tree-view.c:438
 #, c-format
 msgid "Are you sure you want to send the %s signal to the PID %d?"
 msgstr "Сапраўды адправіць сігнал %s PID %d?"
 
-#: src/process-tree-view.c:441
+#: src/process-tree-view.c:439
 msgid "terminate"
 msgstr "знішчыць"
 
-#: src/process-tree-view.c:441
+#: src/process-tree-view.c:439
 msgid "kill"
 msgstr "забіць"
 
-#: src/process-tree-view.c:453
+#: src/process-tree-view.c:452
 msgid "Error sending signal"
 msgstr "Падчас адпраўлення сігналу адбылася памылка"
 
-#: src/process-tree-view.c:455
+#: src/process-tree-view.c:454
 #, c-format
 msgid ""
 "An error was encountered by sending a signal to the PID %d. It is likely you"
@@ -170,7 +191,7 @@ msgid ""
 "you don't have the required privileges."
 msgstr "Падчас прызначэння прыярытэту PID %d адбылася памылка. Магчыма, ў вас няма правоў на гэта."
 
-#: src/process-tree-view.c:575 src/process-tree-view.c:718
+#: src/process-tree-view.c:575 src/process-tree-view.c:719
 msgid "Stop"
 msgstr "Спыніць"
 
@@ -211,49 +232,57 @@ msgid "Priority"
 msgstr "Прыярытэт"
 
 #. Same trick as above
-#: src/process-tree-view.c:630 src/process-tree-view.c:729
+#: src/process-tree-view.c:630 src/process-tree-view.c:731
 msgid "Copy command line"
 msgstr ""
 
-#: src/process-window.c:165
+#: src/process-window.c:94 src/process-window.ui:44
+msgid "Collapse all process trees"
+msgstr ""
+
+#: src/process-window.c:99
+msgid "Expand all process trees"
+msgstr ""
+
+#: src/process-window.c:199
 msgid "Bad Window"
 msgstr "Сапсаванае акно"
 
-#: src/process-window.c:165
+#: src/process-window.c:199
 #, c-format
 msgid "Window id 0x%lx does not exist!"
 msgstr "Акно id 0x%lx не існуе!"
 
-#: src/process-window.c:170
+#: src/process-window.c:204
 msgid "XGetWindowProperty failed"
 msgstr "XGetWindowProperty даў хібу"
 
-#: src/process-window.c:170
+#: src/process-window.c:204
 msgid "XGetWindowProperty failed!"
 msgstr "XGetWindowProperty даў хібу!"
 
-#: src/process-window.c:182
+#: src/process-window.c:216
 msgid "No PID found"
 msgstr "Аніводнага PID не знойдзена"
 
-#: src/process-window.c:182
+#: src/process-window.c:216
 #, c-format
 msgid "No PID found for window 0x%lx."
 msgstr "Аніводнага PID для акна 0x%lx не знойдзена."
 
-#: src/process-window.c:381
+#: src/process-window.c:422
 msgid "Filter on process name"
 msgstr "Фільтраваць па назве працэсу"
 
-#: src/process-window.c:385
+#: src/process-window.c:426
 msgid "Starting task"
 msgstr ""
 
-#: src/process-window.c:385
+#: src/process-window.c:426
 msgid "Changing task"
 msgstr ""
 
-#: src/process-window.c:385
+#: src/process-window.c:426
 msgid "Terminating task"
 msgstr ""
 
@@ -263,11 +292,11 @@ msgstr "Налады"
 
 #: src/process-window.ui:35
 msgid "Identify an open window by clicking on it."
-msgstr ""
+msgstr "Вызначыць адкрытае акно пстрыкнуўшы па яму."
 
-#: src/process-window.ui:127
+#: src/process-window.ui:136
 msgid "You are using the root account, you may harm your system."
-msgstr ""
+msgstr "Выкарыстоўваючы root-акаўнт можна пашкодзіць сістэму."
 
 #: src/settings-dialog.c:146
 msgid "Easy to use task manager"
@@ -291,7 +320,7 @@ msgstr "Пра праграму"
 
 #: src/settings-dialog.ui:92
 msgid "_Close"
-msgstr ""
+msgstr "_Зачыніць"
 
 #: src/settings-dialog.ui:139
 msgid "Show all processes"
@@ -343,7 +372,7 @@ msgstr "Асноўнае"
 
 #: src/settings-dialog.ui:401
 msgid "Virtual Bytes"
-msgstr ""
+msgstr "Віртуальных байтаў"
 
 #: src/settings-dialog.ui:415
 msgid "Group Virtual Bytes"
@@ -361,7 +390,7 @@ msgstr ""
 msgid "Columns"
 msgstr "Слупкі"
 
-#: src/task-manager.c:254 src/task-manager.c:257
+#: src/task-manager.c:208 src/task-manager.c:211
 #, c-format
 msgid "%s%%"
 msgstr "%s%%"
