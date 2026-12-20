@@ -37,11 +37,11 @@ msgstr "bewaken;belasting;systeem;taak;prestaties;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Open geen venster voor taakbeheerder"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Starten als op zichzelf staand programma"
 
 #: src/main.c:36
 msgid "Print version information and exit"
