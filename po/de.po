@@ -40,11 +40,11 @@ msgstr "überwachen;Ressourcen;System;Prozess;Leistung;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Öffne kein Prozessverwaltungsfenster"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Als eigenständige Anwendung starten"
 
 #: src/main.c:36
 msgid "Print version information and exit"
