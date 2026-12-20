@@ -37,11 +37,11 @@ msgstr "モニター;リソース;システム;タスク;パフォーマンス;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "タスクマネージャーのウィンドウを開かないでください"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "スタンドアロンで起動"
 
 #: src/main.c:36
 msgid "Print version information and exit"
