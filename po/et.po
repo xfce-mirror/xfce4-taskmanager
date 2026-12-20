@@ -35,11 +35,11 @@ msgstr "monitooring;jõudlus;kiirus;tegum;tegumihaldur;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Ära ava tegumihalduri akent"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Käivitamine eraldi rakendusena"
 
 #: src/main.c:36
 msgid "Print version information and exit"
