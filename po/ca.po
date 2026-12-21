@@ -40,11 +40,11 @@ msgstr "monitor;recursos;sistema;tasca;rendiment;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "No obris una finestra del gestor de tasques"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Obre de manera autònoma"
 
 #: src/main.c:36
 msgid "Print version information and exit"
