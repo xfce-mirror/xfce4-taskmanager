@@ -38,11 +38,11 @@ msgstr "monitor;resources;system;task;performance;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "不要開啟工作管理員視窗"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "獨立啟動"
 
 #: src/main.c:36
 msgid "Print version information and exit"
