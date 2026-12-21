@@ -37,11 +37,11 @@ msgstr "prižiūryklė;priziurykle;ištekliai;istekliai;išteklių;istekliu;sist
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Neatverti užduočių tvarkytuvės lango"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Paleisti atskirą"
 
 #: src/main.c:36
 msgid "Print version information and exit"
