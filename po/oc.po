@@ -37,11 +37,11 @@ msgstr "monitor;susvelhança;ressorsas;sistèma;prètzfach;prètzfait;performan�
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Dobrir pas la fenèstra del gestionari de prètzfaits"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Lançar de manièra autonòma"
 
 #: src/main.c:36
 msgid "Print version information and exit"
