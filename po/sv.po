@@ -42,11 +42,11 @@ msgstr "övervaka;resurser;system;uppgift;prestanda;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Öppna inte ett fönster för aktivitetshanteraren"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Starta fristående"
 
 #: src/main.c:36
 msgid "Print version information and exit"
