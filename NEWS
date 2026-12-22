@@ -1,3 +1,51 @@
+1.6.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- Harmonize return mode in main.c
+- Add missing strings to translate in --help output
+- Add --version option
+- Fix dialog parent lookup
+- Remove unused .gitmodules file
+- Fix dialogs without parent
+- process-window: Add toolbar button to expand/collapse all process 
+trees
+- I18n: Update po/LINGUAS list
+- Remove unnecessary assignment of _parent_class
+- gcc-analyzer: Fix -Wanalyzer-null-dereference
+- cppcheck: Fix redundantInitialization
+- cppcheck: Fix unusedStructMember
+- cppcheck: Fix AssignmentIntegerToAddress
+- cppcheck: Fix memleakOnRealloc
+- cppcheck: Fix knownConditionTrueFalse
+- cppcheck: Fix uninitvar
+- gobject-linter: Fix property_canonical_name
+- gobject-linter: Fix use_clear_functions
+- gobject-linter: Fix missing_implementation
+- gobject-linter: Fix property_enum_coverage
+- gobject-linter: Fix g_param_spec_static_strings
+- gobject-linter: Fix strcmp_explicit_comparison
+- gobject-linter: Fix missing_autoptr_cleanup
+- status-icon: Track icon theme change
+- Use g_utf8_make_valid instead of custom code
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- README.md: Add uninstall info
+- Update README.OS-implementation after switchover to meson
+- Remove autotools build
+- tree-view: Fix command line not copied when shown as tree
+- meson-build: Fix kvm library linking on FreeBSD
+- Translation Updates:
+  Albanian, Arabic, Armenian (Armenia), Asturian, Azerbaijani, Basque,
+  Belarusian, Bulgarian, Catalan, Chinese (China), Chinese (Hong Kong),
+  Chinese (Taiwan), Croatian, Czech, Danish, Dutch, Eastern Armenian,
+  English (Australia), English (United Kingdom), Estonian, Finnish,
+  French, Galician, Georgian, German, Greek, Hebrew, Hungarian,
+  Icelandic, Indonesian, Interlingue, Italian, Japanese, Kazakh,
+  Korean, Lao, Latvian, Lithuanian, Malay, Norwegian Bokmål, Occitan
+  (post 1500), Persian (Iran), Polish, Portuguese, Portuguese (Brazil),
+  Romanian, Russian, Serbian, Slovak, Slovenian, Spanish, Swedish,
+  Telugu, Thai, Turkish, Ukrainian, Uyghur, Vietnamese
+
 1.6.0 (2025-05-21)
 =====
 Meson has been added as a build system in this release, and the
