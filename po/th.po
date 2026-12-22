@@ -37,11 +37,11 @@ msgstr "เฝ้าสังเกต;ตรวจสอบ;ทรัพยา�
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "ไม่ต้องเปิดหน้าต่างโปรแกรมจัดการงาน"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "เรียกทำงานแบบโปรแกรมโดด"
 
 #: src/main.c:36
 msgid "Print version information and exit"
