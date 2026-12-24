@@ -36,11 +36,11 @@ msgstr "sledování;zdroje;prostředky;systém;úloha;výkon;procesy;"
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Neotevře okno Správce úloh"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Spustí samostatnou instanci"
 
 #: src/main.c:36
 msgid "Print version information and exit"
