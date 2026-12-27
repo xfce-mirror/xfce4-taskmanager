@@ -1,0 +1,392 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR Xfce
+# This file is distributed under the same license as the xfce-apps.xfce4-taskmanager package.
+# 
+# Translators:
+msgid ""
+msgstr ""
+"Project-Id-Version: Xfce Apps\n"
+"Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
+"POT-Creation-Date: 2026-12-19 12:57+0100\n"
+"PO-Revision-Date: 2013-07-03 18:41+0000\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: Latin (http://app.transifex.com/xfce/xfce-apps/language/la/)\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: la\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: xfce4-taskmanager.desktop.in:3 xfce4-taskmanager.desktop.in:5
+#: src/main.c:232 src/process-tree-view.c:440 src/process-tree-view.c:457
+#: src/process-tree-view.c:490 src/process-window.ui:7
+#: src/settings-dialog.c:142
+msgid "Task Manager"
+msgstr "Administrātor operum"
+
+#: xfce4-taskmanager.desktop.in:4
+msgid "Easy to use application to monitor system resources"
+msgstr "Applicātiō quā facile opēs systēmatis inspicere potes"
+
+#: xfce4-taskmanager.desktop.in:12
+msgid "monitor;resources;system;task;performance;"
+msgstr "inspectiō;opēs;systēma;opus;efficientia;"
+
+#: src/main.c:34
+msgid "Don't open a task manager window"
+msgstr "Nōlī aperīre fenestram administrātōris operum"
+
+#: src/main.c:35
+msgid "Launch standalone"
+msgstr "Incipe sēparātim"
+
+#: src/main.c:36
+msgid "Print version information and exit"
+msgstr "Ostende īnfōrmātiōnem dē versiōne et exī"
+
+#: src/main.c:61
+msgid "Quit"
+msgstr "Exī"
+
+#: src/main.c:180
+#, c-format
+msgid ""
+"<b>Processes:</b> %u\n"
+"<b>CPU:</b> %.0f%%\n"
+"<b>Memory:</b> %s\n"
+"<b>Swap:</b> %s"
+msgstr "<b>Prōcessūs:</b> %u\n<b>CPU:</b> %.0f%%\n<b>Memoria:</b> %s\n<b>Memoria vicāria:</b> %s"
+
+#: src/main.c:251
+msgid "The Xfce development team. All rights reserved."
+msgstr "Grex prōgrammātōrum Xfce. Omnia iūra reservāta sunt."
+
+#: src/main.c:252
+#, c-format
+msgid "Please report bugs to <%s>."
+msgstr "Quaesō, vitia ad <%s> nūntiā."
+
+#: src/main.c:276
+msgid "Xfce Notify Daemon"
+msgstr "Daemōn nūntiōrum Xfce"
+
+#: src/main.c:278
+msgid "Settings daemon is unavailable"
+msgstr "Daemōn optiōnum nōn praestō est"
+
+#: src/process-statusbar.c:181 src/process-window.c:602
+#, c-format
+msgid "CPU: %s%%"
+msgstr "CPU: %s%%"
+
+#: src/process-statusbar.c:189 src/process-window.c:606
+#, c-format
+msgid "Memory: %s"
+msgstr "Memoria: %s"
+
+#: src/process-statusbar.c:197
+#, c-format
+msgid "Swap: %s"
+msgstr "Memoria vicāria: %s"
+
+#: src/process-statusbar.c:212
+#, c-format
+msgid "Processes: %d"
+msgstr "Prōcessūs: %d"
+
+#: src/process-tree-view.c:151
+msgid "Task"
+msgstr "Opus"
+
+#: src/process-tree-view.c:162 src/settings-dialog.ui:359
+msgid "PID"
+msgstr "PID"
+
+#: src/process-tree-view.c:170 src/settings-dialog.ui:373
+msgid "PPID"
+msgstr "PPID"
+
+#: src/process-tree-view.c:178 src/settings-dialog.ui:387
+msgid "State"
+msgstr "Status"
+
+#: src/process-tree-view.c:187
+msgid "VSZ"
+msgstr "VSZ"
+
+#: src/process-tree-view.c:195
+msgid "Group VSZ"
+msgstr "Coetūs VSZ"
+
+#: src/process-tree-view.c:203
+msgid "RSS"
+msgstr "RSS"
+
+#: src/process-tree-view.c:211
+msgid "Group RSS"
+msgstr "Coetūs RSS"
+
+#: src/process-tree-view.c:219 src/settings-dialog.ui:457
+msgid "UID"
+msgstr "UID"
+
+#: src/process-tree-view.c:227 src/settings-dialog.ui:471
+msgid "CPU"
+msgstr "CPU"
+
+#: src/process-tree-view.c:235 src/settings-dialog.ui:485
+msgid "Group CPU"
+msgstr "Coetūs CPU"
+
+#. TRANSLATORS: “Prio.” is short for Priority, it appears in the tree view
+#. header.
+#: src/process-tree-view.c:244
+msgid "Prio."
+msgstr "Priōr."
+
+#: src/process-tree-view.c:436
+msgid "Terminate task"
+msgstr "Fīnī opus"
+
+#: src/process-tree-view.c:436
+msgid "Kill task"
+msgstr "Vī fīnī opus"
+
+#: src/process-tree-view.c:438
+#, c-format
+msgid "Are you sure you want to send the %s signal to the PID %d?"
+msgstr "Vīsne vērē sīgnum «%s» ad PID %d mittere?"
+
+#: src/process-tree-view.c:439
+msgid "terminate"
+msgstr "fīnī"
+
+#: src/process-tree-view.c:439
+msgid "kill"
+msgstr "vī fīnī"
+
+#: src/process-tree-view.c:452
+msgid "Error sending signal"
+msgstr "Error in sīgnō mittendō"
+
+#: src/process-tree-view.c:454
+#, c-format
+msgid ""
+"An error was encountered by sending a signal to the PID %d. It is likely you"
+" don't have the required privileges."
+msgstr "Error accidit dum sīgnum ad PID %d mittitur. Fortasse potestātem necessāriam nōn habēs."
+
+#: src/process-tree-view.c:485
+msgid "Error setting priority"
+msgstr "Error in priōritāte statuendā"
+
+#: src/process-tree-view.c:487
+#, c-format
+msgid ""
+"An error was encountered by setting a priority to the PID %d. It is likely "
+"you don't have the required privileges."
+msgstr "Error accidit dum priōritās prō PID %d statuitur. Fortasse potestātem necessāriam nōn habēs."
+
+#: src/process-tree-view.c:575 src/process-tree-view.c:719
+msgid "Stop"
+msgstr "Siste"
+
+#: src/process-tree-view.c:582
+msgid "Continue"
+msgstr "Perge"
+
+#: src/process-tree-view.c:588
+msgid "Terminate"
+msgstr "Fīnī"
+
+#: src/process-tree-view.c:594
+msgid "Kill"
+msgstr "Vī fīnī"
+
+#: src/process-tree-view.c:601
+msgid "Very low"
+msgstr "Valdē humilis"
+
+#: src/process-tree-view.c:606
+msgid "Low"
+msgstr "Humilis"
+
+#: src/process-tree-view.c:611
+msgid "Normal"
+msgstr "Normālis"
+
+#: src/process-tree-view.c:616
+msgid "High"
+msgstr "Alta"
+
+#: src/process-tree-view.c:621
+msgid "Very high"
+msgstr "Valdē alta"
+
+#: src/process-tree-view.c:626 src/settings-dialog.ui:499
+msgid "Priority"
+msgstr "Priōritās"
+
+#. Same trick as above
+#: src/process-tree-view.c:630 src/process-tree-view.c:731
+msgid "Copy command line"
+msgstr "Duplicā līneam iussī"
+
+#: src/process-window.c:94 src/process-window.ui:44
+msgid "Collapse all process trees"
+msgstr "Contrahe omnēs arborēs prōcessuum"
+
+#: src/process-window.c:99
+msgid "Expand all process trees"
+msgstr "Expande omnēs arborēs prōcessuum"
+
+#: src/process-window.c:199
+msgid "Bad Window"
+msgstr "Fenestra nōn valida"
+
+#: src/process-window.c:199
+#, c-format
+msgid "Window id 0x%lx does not exist!"
+msgstr "Fenestra cum ID 0x%lx nōn exsistit!"
+
+#: src/process-window.c:204
+msgid "XGetWindowProperty failed"
+msgstr "XGetWindowProperty nōn successit"
+
+#: src/process-window.c:204
+msgid "XGetWindowProperty failed!"
+msgstr "XGetWindowProperty nōn successit!"
+
+#: src/process-window.c:216
+msgid "No PID found"
+msgstr "Nūllus PID inventus est"
+
+#: src/process-window.c:216
+#, c-format
+msgid "No PID found for window 0x%lx."
+msgstr "Nūllus PID prō fenestrā 0x%lx inventus est."
+
+#: src/process-window.c:422
+msgid "Filter on process name"
+msgstr "Filtrā secundum nōmen prōcessūs"
+
+#: src/process-window.c:426
+msgid "Starting task"
+msgstr "Opus incipit"
+
+#: src/process-window.c:426
+msgid "Changing task"
+msgstr "Opus mūtātur"
+
+#: src/process-window.c:426
+msgid "Terminating task"
+msgstr "Opus fīnītur"
+
+#: src/process-window.ui:26
+msgid "Settings"
+msgstr "Optiōnēs"
+
+#: src/process-window.ui:35
+msgid "Identify an open window by clicking on it."
+msgstr "Preme fenestram apertam ut eam agnōscās."
+
+#: src/process-window.ui:136
+msgid "You are using the root account, you may harm your system."
+msgstr "Ratiōne administrātōris (root) ūteris; systēmatī tuō nocēre potes."
+
+#: src/settings-dialog.c:146
+msgid "Easy to use task manager"
+msgstr "Administrātor operum quō facile ūteris"
+
+#: src/settings-dialog.c:149
+msgid "translator-credits"
+msgstr "Richard Neville <aslanmane@protonmail.com> MMXXVI"
+
+#: src/settings-dialog.ui:49
+msgid "Task Manager Settings"
+msgstr "Optiōnēs administrātōris operum"
+
+#: src/settings-dialog.ui:63
+msgid "_Help"
+msgstr "Au_xilium"
+
+#: src/settings-dialog.ui:78
+msgid "About"
+msgstr "Dē applicātiōne"
+
+#: src/settings-dialog.ui:92
+msgid "_Close"
+msgstr "_Claude"
+
+#: src/settings-dialog.ui:139
+msgid "Show all processes"
+msgstr "Ostende omnēs prōcessūs"
+
+#: src/settings-dialog.ui:153
+msgid "Show application icons"
+msgstr "Ostende īconēs applicātiōnum"
+
+#: src/settings-dialog.ui:167
+msgid "Show full command lines"
+msgstr "Ostende integrās līneās iussōrum"
+
+#: src/settings-dialog.ui:181
+msgid "Show processes as tree"
+msgstr "Ostende prōcessūs in fōrmā arboris"
+
+#: src/settings-dialog.ui:195
+msgid "Show legend"
+msgstr "Ostende explicātiōnem"
+
+#: src/settings-dialog.ui:209
+msgid "Show values with more precision"
+msgstr "Ostende valōrēs accūrātius"
+
+#: src/settings-dialog.ui:230
+msgid "Refresh rate (ms):"
+msgstr "Intervallum renovātiōnis (ms):"
+
+#: src/settings-dialog.ui:269
+msgid "<b>Interface</b>"
+msgstr "<b>Interfaciēs</b>"
+
+#: src/settings-dialog.ui:296
+msgid "Prompt for terminating tasks"
+msgstr "Pete cōnfirmātiōnem antequam opera fīniantur"
+
+#: src/settings-dialog.ui:310
+msgid "Keep in the notification area"
+msgstr "Retinē in āreā nūntiārum"
+
+#: src/settings-dialog.ui:328
+msgid "<b>Miscellaneous</b>"
+msgstr "<b>Miscellānea</b>"
+
+#: src/settings-dialog.ui:345
+msgid "General"
+msgstr "Generālēs"
+
+#: src/settings-dialog.ui:401
+msgid "Virtual Bytes"
+msgstr "Memoria virtuālis"
+
+#: src/settings-dialog.ui:415
+msgid "Group Virtual Bytes"
+msgstr "Memoria virtuālis coetūs"
+
+#: src/settings-dialog.ui:429
+msgid "Resident Bytes"
+msgstr "Memoria in RAM"
+
+#: src/settings-dialog.ui:443
+msgid "Group Resident Bytes"
+msgstr "Memoria coetūs in RAM"
+
+#: src/settings-dialog.ui:520
+msgid "Columns"
+msgstr "Columnae"
+
+#: src/task-manager.c:208 src/task-manager.c:211
+#, c-format
+msgid "%s%%"
+msgstr "%s%%"
