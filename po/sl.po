@@ -39,11 +39,11 @@ msgstr "nadzornik;viri;sistem;opravilo;zmogljivost;monitor;resources;system;task
 
 #: src/main.c:34
 msgid "Don't open a task manager window"
-msgstr ""
+msgstr "Ne odpri okna upravitelja opravil"
 
 #: src/main.c:35
 msgid "Launch standalone"
-msgstr ""
+msgstr "Zaženi samostojno"
 
 #: src/main.c:36
 msgid "Print version information and exit"
@@ -239,11 +239,11 @@ msgstr "Kopiraj ukazno vrstico"
 
 #: src/process-window.c:94 src/process-window.ui:44
 msgid "Collapse all process trees"
-msgstr ""
+msgstr "Skrči vsa drevesa procesov"
 
 #: src/process-window.c:99
 msgid "Expand all process trees"
-msgstr ""
+msgstr "Razširi vsa drevesa procesov"
 
 #: src/process-window.c:199
 msgid "Bad Window"
